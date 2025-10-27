@@ -76,3 +76,101 @@
 
 
 
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team 07 - Function Table</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th, td {
+    border: 1px solid #000;
+    padding: 8px;
+    text-align: left;
+  }
+  th {
+    background-color: #f4cccc; /* light pink header */
+    text-align: center;
+  }
+  td {
+    background-color: #fff2cc; /* light yellow rows */
+  }
+  .team {
+    background-color: #f4cccc;
+    font-weight: bold;
+    text-align: left;
+  }
+</style>
+</head>
+<body>
+
+<table>
+  <tr>
+    <td colspan="3" class="team">TEAM : 07</td>
+  </tr>
+  <tr>
+    <th></th>
+    <th>Functions from User Perspective</th>
+    <th>Functions from Designer Perspective</th>
+  </tr>
+
+  <tr><td>1</td><td>Should be able to track the location</td><td>GPS tracking system will be installed to monitor its position</td></tr>
+  <tr><td>2</td><td>Should automatically come to the user</td><td>The robot will deliver the right item to the right person</td></tr>
+  <tr><td>3</td><td>Envelop sealing without any mess</td><td>Will be done in a sequence</td></tr>
+  <tr><td>4</td><td>User notifications</td><td>Should notify the user once the work is done</td></tr>
+  <tr><td>5</td><td>Should accept user command</td><td>Accept user input through touch panel</td></tr>
+  <tr><td>6</td><td>Should alert the user</td><td>An automated notification mechanism shall be implemented</td></tr>
+  <tr><td>7</td><td></td><td>Use sensors (IR sensors/ultrasonic sensors) to detect and avoid obstacles</td></tr>
+  <tr><td>8</td><td></td><td>Alert reminder or notification to the user</td></tr>
+  <tr><td>9</td><td></td><td>Will automatically go to charging station when low</td></tr>
+  <tr><td>10</td><td></td><td>Will move smoothly without any disturbance to the people</td></tr>
+  <tr><td>11</td><td></td><td>Ensure the safety of document</td></tr>
+  <tr><td>12</td><td></td><td>Semi automated</td></tr>
+  <tr><td>13</td><td></td><td>Complete tasks quickly</td></tr>
+  <tr><td>14</td><td></td><td>Works consistently</td></tr>
+  <tr><td>15</td><td></td><td></td></tr>
+  <tr><td>16</td><td></td><td></td></tr>
+  <tr><td>17</td><td></td><td></td></tr>
+  <tr><td>18</td><td></td><td></td></tr>
+</table>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
